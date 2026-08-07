@@ -1,0 +1,58 @@
+:root {
+    --color-primario: #2c3e6b;
+    --color-secundario: #4a5fa5;
+    --color-fondo: #f5f7fb;
+}
+
+body {
+    background-color: var(--color-fondo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: #ffffff;
+}
+
+.card {
+    border: none;
+    border-radius: 0.75rem;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: transform 0.2s ease;
+}
+
+.table thead {
+    background-color: var(--color-primario);
+}
+
+footer {
+    background-color: var(--color-primario);
+    color: #ffffff;
+    margin-top: auto;
+}
+
+footer p {
+    color: rgba(255, 255, 255, 0.85);
+}
